@@ -1,0 +1,19 @@
+# Byte-compiled / caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Exported media & temporary files
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.mp3
+*.log
+.DS_Store
+Thumbs.db
